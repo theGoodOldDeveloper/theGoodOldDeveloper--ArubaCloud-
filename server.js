@@ -21,16 +21,26 @@ app.use(bodyParser.urlencoded({ extended: true }));
 // app.get("/", (req, res) => {
 //   res.redirect("https://the-good-old-developer.vercel.app/");
 // });
-app.get("/", (req, res) => {
-  res.sendFile(__dirname + "/index.html");
-});
-//NOTE: ez a régi átirányításhoz kellett, de még nem töröltem el
-app.get("/works", (req, res) => {
-  res.sendFile(__dirname + "/index.html");
-});
-app.get("/contact", (req, res) => {
-  res.sendFile(__dirname + "/contact.html");
-});
+const pages = {
+  "/": "index.html",
+  "/doomester": "doomester.html",
+  "/indiva": "indiva.html",
+  "/3dprintprof": "3dprintprof.html",
+  "/chatbot": "chatbot.html",
+  "/contact": "contact.html",
+};
+for (const [route, file] of Object.entries(pages)) {
+  app.get(route, (req, res) => res.sendFile(__dirname + "/" + file));
+}
+// régi útvonalak és nyelvi URL-ek a főoldalra
+app.get("/works", (req, res) => res.redirect("/"));
+app.get("/3dprof", (req, res) => res.redirect(301, "/3dprintprof"));
+for (const l of ["hu", "en", "de", "fr"]) {
+  app.get("/" + l, (req, res) => res.redirect("/?lang=" + l));
+}
+
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 // Nodemailer transporter létrehozása
 const transporter = nodemailer.createTransport({
@@ -61,10 +71,10 @@ app.post("/send-email", async (req, res) => {
       subject: "New Contact", // Subject line
       //text: "Hello World and NodeMailer! 😁", // plain text body
       html: `
-      <h1>Name: ${name}</h1>
-      <h2>Mobil number: ${phone} </h2>
-      <h2>E-mail address: ${email} </h2>
-      <h3>message: ${message}</h3>
+      <h1>Name: ${esc(name)}</h1>
+      <h2>Mobil number: ${esc(phone)} </h2>
+      <h2>E-mail address: ${esc(email)} </h2>
+      <h3>message: ${esc(message)}</h3>
       `, // html body
     });
 

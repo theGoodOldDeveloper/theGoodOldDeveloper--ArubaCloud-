@@ -1,382 +1,90 @@
 <!doctype html>
-<html lang="en">
+<html lang="hu">
   <head>
     <meta charset="UTF-8" />
-    <title>theGoodOldDeveloper</title>
-
-    <script
-      src="https://kit.fontawesome.com/ffbd6d2f88.js"
-      crossorigin="anonymous"
-      defer
-    ></script>
-    <link rel="stylesheet" href="./style.css" />
-    <!-- <link rel="stylesheet" href="/public/css/style.css" /> -->
-    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Good Old Developer – Végh Tibor</title>
+    <meta name="description" content="Végh Tibor: full stack fejlesztő, 40 év IT-tapasztalat. DOOMester okosotthon, INDIVA AI-asszisztens, 3DPrintProf 3D nyomtatás, chatbotok." />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
   </head>
-
-  <body>
-    <!-- partial:index.partial.html -->
-    <header>
-      <div class="logo">
-        <h1 class="logo-text">theGoodOldDeveloper</h1>
-        <!-- <a href="#" onclick="languageSelect()" id="langIcon"></a> -->
-        <button class="hamburger-icon">
-          <label for="dropdown">
-            <i class="fa-solid fa-bars"></i>
-            <i class="fa-solid fa-x"></i>
-          </label>
-          <input type="checkbox" id="dropdown" />
-        </button>
-      </div>
-      <ul class="navigation">
-        <!-- <li><a href="#">Home</a></li> -->
-        <li><a href="#" onclick="languageSelect()" id="langIcon"></a></li>
-        <li>
-          <a href="./contact" style="font-size: 2rem">Contact</a>
-        </li>
-      </ul>
-    </header>
-
+  <body data-page="home">
+    <div id="site-header"></div>
     <main>
-      <!-- NOTE: javaScriptCode -->
-      <!-- <div id="HTMLcode"></div> -->
-      <!-- NOTE: javaScriptCode -->
-      <!-- NOTE START -->
-      <!-- BUG https://thegoodolddeveloper.com/-->
-      <div class="container container-1">
-        <button class="mainBTN" id="app-1">
-          <span id="tittle-1"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-1"
-          ></span>
-        </button>
-        <p class="demo" id="image-1"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG DOOMestre.hu...-->
-      <div class="container container-2">
-        <button class="mainBTN" id="app-2">
-          <span id="tittle-2"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-2"
-          ></span>
-        </button>
-        <p class="demo" id="image-2"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div>-->
-      </div>
-      <!-- BUG foglalom.eu-->
-      <div class="container container-6">
-        <button class="mainBTN" id="app-6">
-          <span id="tittle-6"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-6"
-          ></span>
-        </button>
-        <p class="demo" id="image-6"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG ChatGPeTer -->
-      <div class="container container-10">
-        <button class="mainBTN" id="app-10">
-          <span id="tittle-10"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-10"
-          ></span>
-        </button>
-        <p class="demo" id="image-10"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG wwwebPage -->
-      <div class="container container-9">
-        <button class="mainBTN" id="app-9">
-          <span id="tittle-9"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-9"
-          ></span>
-        </button>
-        <p class="demo" id="image-9"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG Web Shop -->
-      <div class="container container-8">
-        <button class="mainBTN" id="app-8">
-          <span id="tittle-8"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-8"
-          ></span>
-        </button>
-        <p class="demo" id="image-8"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG Chatbot -->
-      <div class="container container-0">
-        <button class="mainBTN" id="app-0">
-          <span id="tittle-0"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-0"
-          ></span>
-        </button>
-        <p class="demo" id="image-0"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
+      <section class="hero">
+        <div class="wrap narrow">
+          <p class="eyebrow">THE GOOD OLD DEVELOPER</p>
+          <h1 data-i18n="home.title"></h1>
+          <p class="sub" data-i18n="home.sub"></p>
+          <p class="lead" data-i18n="home.intro1"></p>
+          <p class="lead" data-i18n="home.intro2"></p>
+          <div class="btn-row">
+            <a class="btn" href="/contact" data-i18n="btn.contact"></a>
+            <a class="btn ghost" data-cal target="_blank" rel="noopener" data-i18n="btn.consult"></a>
+          </div>
+        </div>
+      </section>
 
-      <!-- BUG TAGozat...-->
-      <div class="container container-3">
-        <button class="mainBTN" id="app-3">
-          <span id="tittle-3"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-3"
-          ></span>
-        </button>
-        <p class="demo" id="image-3"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG SCOPE & GO...-->
-      <div class="container container-4">
-        <button class="mainBTN" id="app-4">
-          <span id="tittle-4"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-4"
-          ></span>
-        </button>
-        <p class="demo" id="image-4"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG Majdha...-->
-      <div class="container container-5">
-        <button class="mainBTN" id="app-5">
-          <span id="tittle-5"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-5"
-          ></span>
-        </button>
-        <p class="demo" id="image-5"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- BUG eszti.foglalom.eu/-->
-      <div class="container container-7">
-        <button class="mainBTN" id="app-7">
-          <span id="tittle-7"></span> <br /><span
-            style="font-size: 1.5rem; color: bisque"
-            id="tool-7"
-          ></span>
-        </button>
-        <p class="demo" id="image-7"><br /></p>
-        <!-- <div class="copyRight" style="font-size: 1.5rem; color: bisque">
-          ©photovegh
-        </div> -->
-      </div>
-      <!-- NOTE END -->
+      <section>
+        <div class="wrap">
+          <h2 data-i18n="home.areas"></h2>
+          <p class="lead" data-i18n="home.areas.p"></p>
+          <div class="grid">
+            <article class="card">
+              <span class="tag">doomester.hu</span>
+              <h3 data-i18n="dm.card.t"></h3>
+              <p data-i18n="dm.card.p"></p>
+              <div class="btn-row"><a class="btn" href="/doomester" data-i18n="btn.more"></a></div>
+            </article>
+            <article class="card">
+              <span class="tag">indiva.hu</span>
+              <h3 data-i18n="in.card.t"></h3>
+              <p data-i18n="in.card.p"></p>
+              <div class="btn-row"><a class="btn" href="/indiva" data-i18n="btn.more"></a></div>
+            </article>
+            <article class="card">
+              <span class="tag">3dprintprof.hu</span>
+              <h3 data-i18n="d3.card.t"></h3>
+              <p data-i18n="d3.card.p"></p>
+              <div class="btn-row"><a class="btn" href="/3dprintprof" data-i18n="btn.more"></a></div>
+            </article>
+          </div>
+          <div class="grid">
+            <article class="card" style="grid-column: 1 / -1">
+              <span class="tag">AI · Chatbot</span>
+              <h3 data-i18n="chat.card.t"></h3>
+              <p data-i18n="chat.card.p"></p>
+              <div class="btn-row"><a class="btn ghost" href="/chatbot" data-i18n="btn.more"></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="alt">
+        <div class="wrap narrow" style="text-align: center">
+          <h2 data-i18n="contact.block.t"></h2>
+          <p class="lead" data-i18n="contact.block.p"></p>
+          <div class="btn-row" style="justify-content: center">
+            <a class="btn" href="/contact" data-i18n="btn.contact"></a>
+            <a class="btn ghost" data-cal target="_blank" rel="noopener" data-i18n="btn.consult"></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ebook">
+        <div class="wrap two">
+          <div>
+            <h2 data-i18n="ebook.t"></h2>
+            <p class="lead" data-i18n="ebook.p"></p>
+            <div class="btn-row"><a class="btn" data-ebook-url target="_blank" rel="noopener" data-i18n="ebook.btn"></a></div>
+          </div>
+          <a data-ebook-url target="_blank" rel="noopener"><img data-ebook-img src="/e-book-firstpage.jpg" alt="e-book" /></a>
+        </div>
+      </section>
     </main>
-    <!-- partial -->
-    <script
-      src="https://code.jquery.com/jquery-3.6.3.js"
-      integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM="
-      crossorigin="anonymous"
-    ></script>
-    <!-- <script src="script.js?v=20260125"></script> -->
-    <script src="script.js"></script>
-    <!-- //BUGtest -->
-
-    <script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"></script>
-    <script src="https://files.bpcontent.cloud/2024/12/07/09/20241207095340-GZXCSAV5.js"></script>
-
-    <!-- 
-      
-    
-    <script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"></script>
-    
-    <script src="https://files.bpcontent.cloud/2024/12/07/09/20241207095340-GZXCSAV5.js"></script> -->
-
-    <!--<script src="https://files.bpcontent.cloud/2024/12/07/09/20241207095340-GZXCSAV5.js"></script>-->
-    <!-- //BUGtest -->
-    <!-- <script src="20221207095340-GZXCSAV5.js"></script> -->
-    <!-- //BUGtest -->
-    <!-- //BUGtest -->
-    <!-- //BUGtest -->
-    <!-- //BUGtest -->
-
-    <!--
-<script>
-  window.botpressWebChat.init({
-    hostUrl: "https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2024/12/07/09/20241207095340-FB924NFP.json",
-    botId: "581765a1-85e4-4ca6-b13b-ddafaaf86fcc",
-    showWidget: true
-  });
-
-  window.botpressWebChat.onLoad(() => {
-    window.botpressWebChat.sendEvent({ type: 'show' });
-  });
-</script>
- -->
-
-    <!-- <script src="./public/js/script.js"></script> -->
+    <div id="site-footer"></div>
+    <script src="/i18n.js"></script>
   </body>
 </html>
-
-<!-- BUG -->
-
-<!-- INFO: ChatGPT -->
-<!-- <div class="container container-10">
-        <button class="mainBTN" id="app-10">
-          I am a private ChatGPT assistant...<br /><span
-            style="font-size: 1.5rem; color: bisque"
-            >(Implement private ChatGPT with Next.js MongoDB Tailwind deployed
-            on Vercel)
-          </span>
-        </button>
-        <p class="demo">Wild strawberries<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2014 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: wwwebPage -->
-<!-- <div class="container container-9">
-        <button class="mainBTN" id="app-9">
-          I'm wwwebPage<br /><span style="font-size: 1.5rem; color: bisque"
-            >(with classic HTML)</span
-          >
-        </button>
-        <p>A stream and ice (2017)...<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Web Shop -->
-<!-- <div class="container container-8">
-        <button class="mainBTN" id="app-8">
-          I'm a Web Shop<br /><span style="font-size: 1.5rem; color: bisque"
-            >(with REACT pay by Stripe)</span
-          >
-        </button>
-        <p>Unusual exhibition in Paris (2006)...<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Code snippets -->
-<!-- <div class="container container-0">
-        <button class="mainBTN" id="app-0">
-          I am a code snippet repository...<br /><span
-            style="font-size: 1.5rem; color: bisque"
-            >(Next.js & Tailwind & SQLite3)
-          </span>
-        </button>
-        <p class="demo">Blackberry<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Gym appointment booking -->
-<!-- <div class="container container-7">
-        <button class="mainBTN" id="app-7">
-          I'm a Gym appointment booking<br /><span
-            style="font-size: 1.5rem; color: bisque"
-            >(with REACT & SQLite3 & DOCKER)</span
-          >
-        </button>
-        <p>The final purpose...<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Address Book -->
-<!-- <div class="container container-6">
-        <button class="mainBTN" id="app-6">
-          I'm an Address Book<br /><span
-            style="font-size: 1.5rem; color: bisque"
-            >(with REACT & SQLite3)</span
-          >
-        </button>
-        <p>To be, or not to be, that is the question...<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Pub counter-terminal -->
-<!-- <div class="container container-1">
-        <button class="mainBTN" id="app-1">
-          I am a "pub counter-terminal" for touchscreen...<br /><span
-            style="font-size: 1.5rem; color: bisque"
-            >(login code 0, 11, 2 or 3)</span
-          >
-        </button>
-        <p class="demo">Grimming<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Admin counter-terminal -->
-<!-- <div class="container container-2">
-        <button class="mainBTN" id="app-2">
-          I'm the admin of the "pub counter-terminal"...
-        </button>
-        <p>Ratrak<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2008 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: Admin inventory-terminal -->
-<!--<div class="container container-3">
-        <button class="mainBTN" id="app-3">
-          I'm the inventory taker at the "pub counter-terminal"...
-        </button>
-        <p>Sender butterfly<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2009 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: REST API -->
-<!-- <div class="container container-4">
-        <button class="mainBTN" id="app-4">
-          I'm a REST API...<br /><span style="font-size: 1.5rem; color: bisque"
-            >(with MongoDB and TOKEN)</span
-          >
-        </button>
-        <p>Duck and junior ducks<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2016 photovegh
-        </div>
-      </div> -->
-
-<!-- INFO: BLOG -->
-<!-- <div class="container container-5">
-        <button class="mainBTN" id="app-5">
-          I'm a BLOG...<br /><span style="font-size: 1.5rem; color: bisque"
-            >(with MySQL)</span
-          >
-        </button>
-        <p>Cloud ocean at sunset<br /></p>
-        <div class="copyRight" style="font-size: 1rem; color: bisque">
-          ©2015 photovegh
-        </div>
-      </div> -->
